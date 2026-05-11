@@ -1,0 +1,37 @@
+<div style="font-family: Arial, sans-serif; padding: 30px;">
+  
+  <h2 style="font-weight: normal; margin-bottom: 30px;">Calculadora Basica</h2>
+
+  <div style="margin-bottom: 20px;">
+    <p style="margin-bottom: 5px;">Numero 1:</p>
+    <input 
+      type="number" 
+      placeholder="Placeholder" 
+      [(ngModel)]="numero1"
+      style="padding: 8px; width: 220px; border: 1px solid #767676; border-radius: 3px;"
+    >
+  </div>
+
+  <div style="margin-bottom: 30px;">
+    <p style="margin-bottom: 5px;">Numero 2</p>
+    <input 
+      type="number" 
+      placeholder="Placeholder" 
+      [(ngModel)]="numero2"
+      style="padding: 8px; width: 220px; border: 1px solid #767676; border-radius: 3px;"
+    >
+  </div>
+
+  <p style="margin-bottom: 30px; font-size: 16px;">Resultado: {{ resultado }}</p>
+
+  <div style="display: flex; gap: 15px;">
+    <button (click)="sumar()" style="padding: 8px 30px; background-color: #efefef; border: 1px solid #767676; border-radius: 3px; cursor: pointer;">Suma</button>
+    
+    <button (click)="restar()" style="padding: 8px 30px; background-color: #efefef; border: 1px solid #767676; border-radius: 3px; cursor: pointer;">Resta</button>
+    
+    <button (click)="multiplicar()" style="padding: 8px 20px; background-color: #efefef; border: 1px solid #767676; border-radius: 3px; cursor: pointer;">Multiplicacion</button>
+    
+    <button (click)="dividir()" style="padding: 8px 30px; background-color: #efefef; border: 1px solid #767676; border-radius: 3px; cursor: pointer;">Division</button>
+  </div>
+
+</div>
